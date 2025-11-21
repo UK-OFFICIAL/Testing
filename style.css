@@ -1,0 +1,32 @@
+:root{
+  --bg:#0f1724; --card:#121826; --muted:#9aa6b2;
+  --accent1:#ff3b7a; --accent2:#00e0d1;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; font-family:Inter,system-ui,Arial;
+  background:linear-gradient(180deg,#071026 0%, #0f1724 100%); color:#e6eef6;
+  display:flex; align-items:center; justify-content:center; padding:28px;
+}
+.wrap{width:100%;max-width:920px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.title{font-size:28px;font-weight:800}
+.subtitle{color:var(--muted);font-size:13px;margin-top:6px}
+.corner{font-size:12px;color:var(--muted);background:rgba(255,255,255,0.02);padding:6px 8px;border-radius:8px}
+
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.006)); padding:20px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,0.6)}
+.label-title{font-weight:700;margin-bottom:10px}
+.input-row{display:flex;gap:12px;align-items:center}
+.input{flex:1;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);padding:14px 16px;border-radius:10px;color:#cfe9ff;font-size:15px}
+.btn{padding:14px 22px;border-radius:10px;border:0;cursor:pointer;font-weight:800;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#042029;box-shadow:0 6px 18px rgba(0,0,0,0.45)}
+.muted{color:var(--muted);font-size:13px;margin-top:6px}
+.results{margin-top:18px}
+.user-handle{font-weight:800;color:var(--accent2);font-size:18px;margin-top:6px}
+.info{display:flex;gap:12px;align-items:center;padding:16px;background:rgba(255,255,255,0.02);border-radius:12px;margin-top:12px}
+.icon{width:48px;height:48px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;align-items:center;justify-content:center;font-size:20px}
+.label{color:var(--muted);font-size:13px}
+.value{font-weight:700;color:#9ff3eb}
+.card-footer{margin-top:18px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.notice{margin-top:12px;color:var(--muted);font-size:13px}
+#secretAdd{position:fixed;right:8px;bottom:8px;width:36px;height:36px;border-radius:18px;border:0;background:transparent;opacity:0.02}
+@media(max-width:640px){.input-row{flex-direction:column}.btn{width:100%}}
